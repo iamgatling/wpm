@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Typing Speed Test</h1>
+            <p>Test your typing skills!</p>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat-box">
+                <span class="stat-label">WPM</span>
+                <span class="stat-value" id="wpm">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Accuracy</span>
+                <span class="stat-value" id="accuracy">100%</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Time</span>
+                <span class="stat-value" id="time">60s</span>
+            </div>
+        </div>
+
+        <div class="typing-area">
+            <div id="quote-display" class="quote-display"></div>
+            <textarea id="quote-input" class="quote-input" autofocus></textarea>
+        </div>
+
+        <button id="restart-btn" class="restart-btn">Restart Test</button>
+    </div>
+
+    <div id="result-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="result-card">
+                <h2>Test Complete!</h2>
+                <div class="result-grid">
+                    <div class="result-item">
+                        <span class="label">WPM</span>
+                        <span class="value big" id="final-wpm">0</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Accuracy</span>
+                        <span class="value big" id="final-accuracy">0%</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Characters</span>
+                        <span class="value" id="final-chars">0/0</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Errors</span>
+                        <span class="value" id="final-errors">0</span>
+                    </div>
+                </div>
+                <button id="modal-restart-btn" class="primary-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
